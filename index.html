@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>A* Pathfinding Visualizer</title>
+<link rel="stylesheet" href="style.css">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+</head>
+<body>
+
+<div class="app-container">
+  <header>
+    <h1>A* <span>ALGORITHM</span></h1>
+    <div class="controls">
+      <button onclick="visualize()" class="run-btn"><i class="fas fa-play"></i> Find Path</button>
+      <button onclick="clearWalls()" class="secondary"><i class="fas fa-eraser"></i> Clear Walls</button>
+      <button onclick="resetGrid()" class="secondary"><i class="fas fa-redo"></i> Reset All</button>
+    </div>
+    <div class="legend">
+      <span class="l-item"><span class="box start"></span> Start</span>
+      <span class="l-item"><span class="box end"></span> End</span>
+      <span class="l-item"><span class="box wall"></span> Wall</span>
+      <span class="l-item"><span class="box path"></span> Path</span>
+    </div>
+  </header>
+
+  <div id="grid-container"></div>
+  
+  <p class="status" id="status-text">Draw walls, then click "Find Path"</p>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
